@@ -2,7 +2,7 @@
 
 ### Добавление интерфейса
 
-<img width="725" height="307" alt="image" src="https://github.com/user-attachments/assets/87637e63-0295-4ab4-a42a-2abfdb9065d2" />
+<img width="725" height="313" alt="image" src="https://github.com/user-attachments/assets/1442beef-f532-46bf-8cd0-1b1cd3847a23" />
 
 ### Настройка интерфейса
 
