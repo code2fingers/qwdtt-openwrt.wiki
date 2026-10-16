@@ -1,1 +1,19 @@
-Welcome to the qwdtt-openwrt wiki!
+# qWDTT for OpenWRT
+
+### Добавление интерфейса
+
+<img width="725" height="307" alt="image" src="https://github.com/user-attachments/assets/87637e63-0295-4ab4-a42a-2abfdb9065d2" />
+
+### Настройка интерфейса
+
+<img width="725" height="1099" alt="03-interface-setup2" src="https://github.com/user-attachments/assets/074f98c4-76c9-44e8-8f70-925053276d47" />
+
+### Список интерфейсов
+
+<img width="725" height="446" alt="image" src="https://github.com/user-attachments/assets/2ad777f3-d3b6-4e7e-8d6d-6d6ca31b6e49" />
+
+### Страница статуса qWDTT и проверка интерфейса
+
+<img width="373" height="219" alt="image" src="https://github.com/user-attachments/assets/e68e4c33-d25b-40a3-8107-7898a5d8abeb" />
+<br>
+<img width="725" height="856" alt="01-status-page" src="https://github.com/user-attachments/assets/b3a04c96-cdb1-4baa-9bce-a3b16e31e505" />
