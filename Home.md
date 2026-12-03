@@ -6,7 +6,7 @@
 
 ### Настройка интерфейса
 
-<img width="725" height="1099" alt="03-interface-setup2" src="https://github.com/user-attachments/assets/074f98c4-76c9-44e8-8f70-925053276d47" />
+<img width="725" height="1218" alt="03-interface-setup2" src="https://github.com/user-attachments/assets/3fc62867-46c5-46c9-bc76-e1f07e039664" />
 
 ### Список интерфейсов
 
